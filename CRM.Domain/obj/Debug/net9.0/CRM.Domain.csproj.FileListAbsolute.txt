@@ -1,0 +1,15 @@
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\bin\Debug\net9.0\CRM.Domain.deps.json
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\bin\Debug\net9.0\CRM.Domain.runtimeconfig.json
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\bin\Debug\net9.0\CRM.Domain.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\bin\Debug\net9.0\CRM.Domain.pdb
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.csproj.AssemblyReference.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.AssemblyInfoInputs.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.AssemblyInfo.cs
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.sourcelink.json
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\refint\CRM.Domain.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.pdb
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\CRM.Domain.genruntimeconfig.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Domain\obj\Debug\net9.0\ref\CRM.Domain.dll

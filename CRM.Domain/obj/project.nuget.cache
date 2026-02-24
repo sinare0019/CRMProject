@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nGOU0QN5PaY=",
+  "dgSpecHash": "ac9i0aiu0tk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj",
+  "projectFilePath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sina\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\sina\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

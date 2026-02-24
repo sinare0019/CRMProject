@@ -1,0 +1,12 @@
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\bin\Debug\net9.0\CRM.Common.deps.json
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\bin\Debug\net9.0\CRM.Common.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\bin\Debug\net9.0\CRM.Common.pdb
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.AssemblyInfoInputs.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.AssemblyInfo.cs
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.csproj.CoreCompileInputs.cache
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.sourcelink.json
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\refint\CRM.Common.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\CRM.Common.pdb
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Common\obj\Debug\net9.0\ref\CRM.Common.dll

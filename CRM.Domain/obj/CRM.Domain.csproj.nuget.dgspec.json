@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj": {}
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj": {
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj",
         "projectName": "CRM.Domain",
-        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj",
+        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj",
         "packagesPath": "C:\\Users\\sina\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\obj\\",
+        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.BL\\CRM.BL.csproj": {}
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\CRM.BL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.BL\\CRM.BL.csproj": {
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\CRM.BL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.BL\\CRM.BL.csproj",
+        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\CRM.BL.csproj",
         "projectName": "CRM.BL",
-        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.BL\\CRM.BL.csproj",
+        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\CRM.BL.csproj",
         "packagesPath": "C:\\Users\\sina\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.BL\\obj\\",
+        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,11 +32,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\CRM.DA.csproj": {
-                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\CRM.DA.csproj"
+              "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj": {
+                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj"
               },
-              "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\CRM.Model.csproj": {
-                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\CRM.Model.csproj"
+              "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj": {
+                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj"
               }
             }
           }
@@ -56,6 +56,16 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -76,14 +86,14 @@
         }
       }
     },
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\CRM.DA.csproj": {
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\CRM.DA.csproj",
+        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj",
         "projectName": "CRM.DA",
-        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\CRM.DA.csproj",
+        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj",
         "packagesPath": "C:\\Users\\sina\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.DA\\obj\\",
+        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -104,8 +114,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj": {
-                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj"
+              "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj": {
+                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj"
+              },
+              "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj": {
+                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj"
               }
             }
           }
@@ -130,6 +143,12 @@
               "target": "Package",
               "version": "[9.0.9, )"
             },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[9.0.9, )"
@@ -139,6 +158,14 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[10.0.3, )"
             }
           },
           "imports": [
@@ -161,14 +188,14 @@
         }
       }
     },
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj": {
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj",
         "projectName": "CRM.Domain",
-        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\CRM.Domain.csproj",
+        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj",
         "packagesPath": "C:\\Users\\sina\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Domain\\obj\\",
+        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -242,14 +269,14 @@
         }
       }
     },
-    "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\CRM.Model.csproj": {
+    "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\CRM.Model.csproj",
+        "projectUniqueName": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj",
         "projectName": "CRM.Model",
-        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\CRM.Model.csproj",
+        "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\CRM.Model.csproj",
         "packagesPath": "C:\\Users\\sina\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\CRM.Model\\obj\\",
+        "outputPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Model\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -269,7 +296,11 @@
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj": {
+                "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Domain\\CRM.Domain.csproj"
+              }
+            }
           }
         },
         "warningProperties": {

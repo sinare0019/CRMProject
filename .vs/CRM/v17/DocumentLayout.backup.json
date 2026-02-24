@@ -1,7 +1,24 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\sina\\Desktop\\Projects\\Crm\\CRM\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE9C0347-5021-4B36-BCF9-364AE362EFD5}|CRM.DA\\CRM.DA.csproj|c:\\users\\sina\\desktop\\projects\\crmproject\\crm.da\\repository\\leadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE9C0347-5021-4B36-BCF9-364AE362EFD5}|CRM.DA\\CRM.DA.csproj|solutionrelative:crm.da\\repository\\leadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4EEC5A-DA14-4C7A-B497-6F9A8335AEA6}|CRM.BL\\CRM.BL.csproj|c:\\users\\sina\\desktop\\projects\\crmproject\\crm.bl\\service\\leadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4EEC5A-DA14-4C7A-B497-6F9A8335AEA6}|CRM.BL\\CRM.BL.csproj|solutionrelative:crm.bl\\service\\leadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4EEC5A-DA14-4C7A-B497-6F9A8335AEA6}|CRM.BL\\CRM.BL.csproj|c:\\users\\sina\\desktop\\projects\\crmproject\\crm.bl\\mapping\\leadmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4EEC5A-DA14-4C7A-B497-6F9A8335AEA6}|CRM.BL\\CRM.BL.csproj|solutionrelative:crm.bl\\mapping\\leadmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF80C02-8169-4D02-A9A7-1A184892B9DC}|CRM.Net\\CRM.Net.csproj|c:\\users\\sina\\desktop\\projects\\crmproject\\crm.net\\controllers\\leadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF80C02-8169-4D02-A9A7-1A184892B9DC}|CRM.Net\\CRM.Net.csproj|solutionrelative:crm.net\\controllers\\leadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +43,55 @@
             {
               "$type": "Bookmark",
               "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeadMapping.cs",
+              "DocumentMoniker": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\Mapping\\LeadMapping.cs",
+              "RelativeDocumentMoniker": "CRM.BL\\Mapping\\LeadMapping.cs",
+              "ToolTip": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\Mapping\\LeadMapping.cs",
+              "RelativeToolTip": "CRM.BL\\Mapping\\LeadMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:06:33.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LeadsController.cs",
+              "DocumentMoniker": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Net\\Controllers\\LeadsController.cs",
+              "RelativeDocumentMoniker": "CRM.Net\\Controllers\\LeadsController.cs",
+              "ToolTip": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Net\\Controllers\\LeadsController.cs",
+              "RelativeToolTip": "CRM.Net\\Controllers\\LeadsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T19:12:53.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LeadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\Repository\\LeadRepository.cs",
+              "RelativeDocumentMoniker": "CRM.DA\\Repository\\LeadRepository.cs",
+              "ToolTip": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\Repository\\LeadRepository.cs",
+              "RelativeToolTip": "CRM.DA\\Repository\\LeadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:10:57.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LeadService.cs",
+              "DocumentMoniker": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\Service\\LeadService.cs",
+              "RelativeDocumentMoniker": "CRM.BL\\Service\\LeadService.cs",
+              "ToolTip": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.BL\\Service\\LeadService.cs",
+              "RelativeToolTip": "CRM.BL\\Service\\LeadService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:59:17.595Z"
             }
           ]
         }
