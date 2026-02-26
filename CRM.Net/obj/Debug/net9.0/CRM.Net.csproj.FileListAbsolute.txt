@@ -188,3 +188,5 @@ C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\System.Text.E
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\CRM.Common.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.Net\bin\Debug\net9.0\CRM.Common.pdb

@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using CRM.BL.IService;
+using CRM.Common.Extensions;
 using CRM.DA.IRepository;
 using CRM.Domain.Entity;
 using CRM.Domain.Entity.Enums;
@@ -26,22 +27,32 @@ namespace CRM.BL.Service
             _unitOfWork = unitOfWork;
         }
 
+        public async Task<List<LeadStatusSummaryDto>> GetLeadCountByStatusAsync(SourceType sourceType, CancellationToken cancellationToken)
+        {
+            var reportData = await _leadRepository.GetLeadCountByStatusAsync(sourceType, cancellationToken);
+            var counts = reportData
+                .GroupBy(l => l.Status)
+                .Select(g => new LeadStatusSummaryDto
+                {
+                    Status = g.Key,
+                    Count = g.Count()
+                }).ToList();
+            return counts;
+        }
+
         public async Task<Result<bool>> CreateNewLeadAsync(CreateLeadRequestDto command, CancellationToken cancellationToken)
         {
             var lead = _mapper.Map<Lead>(command);
             lead.Status = CurrentStatus.newLead;
-            var leadResult = await _leadRepository.AddLeadAsync(lead, cancellationToken);
+            await _leadRepository.AddLeadAsync(lead, cancellationToken);
 
             var historyRecord = new ActionHistory
             {
-                LeadId = lead.Id,
+                Lead = lead,
                 OldStatus = 0,
                 NewStatus = lead.Status,
             };
-            var historyResult = await _actionHistoryRepository.AddHistoryEntryAsync(historyRecord, cancellationToken);
-
-            if (!leadResult.IsSuccess || !historyResult.IsSuccess)
-                return leadResult;
+            await _actionHistoryRepository.AddHistoryEntryAsync(historyRecord, cancellationToken);
 
             try
             {
@@ -54,12 +65,6 @@ namespace CRM.BL.Service
             }
         }
 
-        public async Task<List<LeadStatusSummaryDto>> GetLeadCountByStatusAsync(SourceType sourceType, CancellationToken cancellationToken)
-        {
-            var reportData = await _leadRepository.GetLeadCountByStatusAsync(sourceType, cancellationToken);
-            return reportData;
-        }
-
         public async Task<Result<bool>> UpdateLeadStatusAsync(int leadId, CurrentStatus newStatus, CancellationToken cancellationToken)
         {
             var lead = await _leadRepository.GetLeadByIdAsync(leadId, cancellationToken);
@@ -70,7 +75,7 @@ namespace CRM.BL.Service
 
             var oldStatus = lead.Status;
             lead.Status = newStatus;
-            var leadResult = await _leadRepository.UpdateLeadAsync(lead, cancellationToken);
+            await _leadRepository.UpdateLeadAsync(lead, cancellationToken);
 
             var historyRecord = new ActionHistory
             {
@@ -78,10 +83,8 @@ namespace CRM.BL.Service
                 OldStatus = oldStatus,
                 NewStatus = newStatus,
             };
-            var historyResult = await _actionHistoryRepository.AddHistoryEntryAsync(historyRecord, cancellationToken);
+            await _actionHistoryRepository.AddHistoryEntryAsync(historyRecord, cancellationToken);
 
-            if (!leadResult.IsSuccess || !historyResult.IsSuccess)
-                return leadResult;
 
             try
             {
@@ -96,7 +99,24 @@ namespace CRM.BL.Service
 
         public async Task<List<ActionHistoryDto>> GetLeadStatusReportAsync(CancellationToken cancellationToken = default)
         {
-            return await _leadRepository.GetLeadStatusReportAsync(cancellationToken);
+            var actionHistory = await _leadRepository.GetLeadStatusReportAsync(cancellationToken);
+            var result = actionHistory
+                .Select(h => new ActionHistoryDto
+                {
+                    Id = h.Id,
+                    LeadId = h.LeadId,
+                    OldStatus = h.OldStatus.GetDisplayName(),
+                    NewStatus = h.NewStatus.GetDisplayName(),
+                    CreateDate = h.CreateDate,
+                    LeadEmail = h.Lead.Email,
+                    LeadName = h.Lead.Name,
+                    LeadMobileNumber = h.Lead.MobileNumber,
+                })
+                .OrderBy(h => h.LeadId)
+                .ThenBy(h => h.CreateDate)
+                .ToList();
+
+            return result;
         }
     }
 }

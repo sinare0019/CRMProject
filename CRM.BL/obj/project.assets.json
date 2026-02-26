@@ -1161,6 +1161,16 @@
           }
         }
       },
+      "CRM.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/CRM.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CRM.Common.dll": {}
+        }
+      },
       "CRM.DA/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
@@ -3204,6 +3214,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "CRM.Common/1.0.0": {
+      "type": "project",
+      "path": "../CRM.Common/CRM.Common.csproj",
+      "msbuildProject": "../CRM.Common/CRM.Common.csproj"
+    },
     "CRM.DA/1.0.0": {
       "type": "project",
       "path": "../CRM.DA/CRM.DA.csproj",
@@ -3223,6 +3238,7 @@
   "projectFileDependencyGroups": {
     "net9.0": [
       "AutoMapper.Extensions.Microsoft.DependencyInjection >= 12.0.1",
+      "CRM.Common >= 1.0.0",
       "CRM.DA >= 1.0.0",
       "CRM.Model >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 9.0.9"
@@ -3260,6 +3276,9 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
+            "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Common\\CRM.Common.csproj": {
+              "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.Common\\CRM.Common.csproj"
+            },
             "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj": {
               "projectPath": "C:\\Users\\sina\\Desktop\\Projects\\CRMProject\\CRM.DA\\CRM.DA.csproj"
             },

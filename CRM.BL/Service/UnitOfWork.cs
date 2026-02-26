@@ -14,7 +14,6 @@ namespace CRM.BL.Service
 
         public void Dispose()
         {
-            throw new NotImplementedException();
         }
 
         public async Task SaveChangesAsync(CancellationToken cancellationToken)

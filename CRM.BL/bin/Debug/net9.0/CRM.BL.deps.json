@@ -9,6 +9,7 @@
       "CRM.BL/1.0.0": {
         "dependencies": {
           "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
+          "CRM.Common": "1.0.0",
           "CRM.DA": "1.0.0",
           "CRM.Model": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.9"
@@ -716,6 +717,14 @@
           }
         }
       },
+      "CRM.Common/1.0.0": {
+        "runtime": {
+          "CRM.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "CRM.DA/1.0.0": {
         "dependencies": {
           "CRM.Domain": "1.0.0",
@@ -1210,6 +1219,11 @@
       "sha512": "sha512-IXoJOXIqc39AIe+CIR7koBtRGMiCt/LPM3lI+PELtDIy9XdyeSrwXFdWV9dzJ2Awl0paLWUaknLxFQ5HpHZUog==",
       "path": "system.windows.extensions/6.0.0",
       "hashPath": "system.windows.extensions.6.0.0.nupkg.sha512"
+    },
+    "CRM.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "CRM.DA/1.0.0": {
       "type": "project",

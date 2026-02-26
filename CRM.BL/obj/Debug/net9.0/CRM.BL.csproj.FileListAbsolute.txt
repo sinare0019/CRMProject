@@ -18,3 +18,5 @@ C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\obj\Debug\net9.0\CRM.BL.dll
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\obj\Debug\net9.0\refint\CRM.BL.dll
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\obj\Debug\net9.0\CRM.BL.pdb
 C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\obj\Debug\net9.0\ref\CRM.BL.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\bin\Debug\net9.0\CRM.Common.dll
+C:\Users\sina\Desktop\Projects\CRMProject\CRM.BL\bin\Debug\net9.0\CRM.Common.pdb
